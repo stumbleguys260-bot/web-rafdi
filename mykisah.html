@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Kisah</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- TRANSISI CSS -->
+  <style>
+    .page {
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+
+    .page.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="page">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand fade-link" href="index.html">Beranda</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <a class="nav-link"
+        href="https://wa.me/6283174030237?text=Halo%20saya%20ingin%20menghubungi%20Anda"
+        target="_blank">
+        Kontak
+        </a>
+          <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown">
+              klik ini
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="mygames.html">My Games</a></li>
+              <li><a class="dropdown-item fade-link" href="mykisah.html">My Kisah</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item">About me</a></li>
+            </ul>
+          </li>
+           <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CARD -->
+  <div class="container mt-4">
+    <div class="d-flex gap-4 flex-wrap">
+
+      <div class="card" style="width: 18rem;">
+        <img src="wp2801244.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Hinata Hyuga</h5>
+          <p class="card-text">Wanita tangguh dan setia dalam Naruto Shippuden</p>
+          <a class="btn btn-primary">Lihat foto</a>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="IMG-20250908-WA0019-400x225.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Waguri Kaoruko</h5>
+          <p class="card-text">Gadis muda dengan rambut bergelombang sebahu</p>
+          <a class="btn btn-primary">Lihat foto</a>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="featured-8.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Nico Robin</h5>
+          <p class="card-text">Putri Nico Olvia, pemakan Hana Hana no Mi</p>
+          <a class="btn btn-primary">Lihat foto</a>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="1392208-Eudora-Mobile-Legends-Video-Game.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Eudora</h5>
+          <p class="card-text">hero mage yang mampu menyambar listrik kepada siapapun yang menyentuhnya</p>
+          <a class="btn btn-primary">Lihat foto</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- SCRIPT TRANSISI -->
+<script>
+  // fade in
+  window.onload = () => {
+    document.querySelector('.page').classList.add('show');
+  };
+
+  // fade out
+  document.querySelectorAll('.fade-link').forEach(link => {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      const tujuan = this.getAttribute('href');
+      document.querySelector('.page').classList.remove('show');
+      setTimeout(() => {
+        window.location.href = tujuan;
+      }, 500);
+    });
+  });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
